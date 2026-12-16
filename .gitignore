@@ -3,6 +3,7 @@ vendor/
 .env
 *.log
 config/config.php
-dev/docs/composer.lock
+dev/docs/
+composer.lock
 .phpunit.cache/
 .phpunit.result.cache
