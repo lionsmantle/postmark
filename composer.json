@@ -1,0 +1,31 @@
+{
+    "name": "lionsmantle/postmark",
+	"description": "Saloon-based client for the Postmark API",
+    "type": "library",
+    "repositories": [
+    ],
+    "autoload": {
+        "psr-4": {
+            "LionsMantle\\Postmark\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "require": {
+        "saloonphp/saloon": "^4.0",
+        "saloonphp/rate-limit-plugin": "^2.0"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.3"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
